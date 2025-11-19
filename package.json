@@ -1,0 +1,39 @@
+{
+  "name": "tcp-udp-servers",
+  "version": "1.0.0",
+  "description": "TCP and UDP servers implementation in Node.js",
+  "main": "index.js",
+  "scripts": {
+    "tcp:server": "node tcp/server.js",
+    "tcp:client": "node tcp/client.js",
+    "tcp:chat": "node tcp/chat-server.js",
+    "udp:server": "node udp/server.js",
+    "udp:client": "node udp/client.js",
+    "example:tcp-echo": "node examples/tcp-echo-server.js",
+    "example:udp-broadcast": "node examples/udp-broadcast-server.js",
+    "example:chat": "node examples/multi-client-chat.js",
+    "dev:tcp": "nodemon tcp/server.js",
+    "dev:udp": "nodemon udp/server.js",
+    "test": "jest",
+    "test:tcp": "jest tests/tcp.test.js",
+    "test:udp": "jest tests/udp.test.js",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "tcp",
+    "udp",
+    "server",
+    "nodejs",
+    "networking"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.0",
+    "jest": "^29.0.0"
+  }
+}
+
